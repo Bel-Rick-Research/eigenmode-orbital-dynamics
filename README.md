@@ -1,5 +1,10 @@
 # Eigenmode Orbital Dynamics — Research Paper & Prediction Catalog
 
+<!-- research-program-navigation -->
+**Research program:** [Roadmap](https://github.com/Bel-Rick-Research/Research-Roadmap) | [Physics](https://github.com/Bel-Rick-Research/Physics) | Eigenmode orbital dynamics series, Paper 1  
+**Previous:** None | **Next:** [Paper 2, planned](https://github.com/Bel-Rick-Research/Physics#eigenmode-orbital-dynamics-series)
+<!-- /research-program-navigation -->
+
 [Primary Research Paper](paper/EIGENMODE-ORBITAL-DYNAMICS.md) | [Compiled PDF](paper/EIGENMODE-ORBITAL-DYNAMICS.pdf) | [Exoplanet Predictions](paper/EXOPLANET-PREDICTIONS.md) | [Interactive 3D Simulation](simulation/index.html) | [Summation Video & Narration](summation-video/narration/YOUTUBE-SCRIPT-ELI5.md)
 
 **Classification:** Theoretical & Observational Astrophysics — Macroscopic Standing Wave Mechanics  
