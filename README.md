@@ -1,8 +1,10 @@
 # Eigenmode Orbital Dynamics — Research Paper & Prediction Catalog
 
 <!-- research-program-navigation -->
-**Research program:** [Roadmap](https://github.com/Bel-Rick-Research/Research-Roadmap) | [Physics](https://github.com/Bel-Rick-Research/Physics) | Eigenmode orbital dynamics series, Paper 1  
-**Previous:** None | **Next:** [Paper 2, planned](https://github.com/Bel-Rick-Research/Physics#eigenmode-orbital-dynamics-series)
+**Research program:** [Roadmap](https://github.com/Bel-Rick-Research/Research-Roadmap) | [Physics](https://github.com/Bel-Rick-Research/Physics) | **Eigenmode Orbital Dynamics Trilogy**  
+- **Paper 1:** [eigenmode-orbital-dynamics](https://github.com/Bel-Rick-Research/eigenmode-orbital-dynamics) (Semi-Major Axis Quantization & Inner Corotation Anchor)  
+- **Paper 2:** [Eigenmode-Orbital-Dynamics-II](https://github.com/Bel-Rick-Research/Eigenmode-Orbital-Dynamics-II) (Golden-Ratio Cavity Equilibrium $k = \phi$, Formation Fossils $\Delta k$, and Multi-Body Boundary Locks)  
+- **Paper 3:** [Eigenmode-Orbital-Dynamics-III](https://github.com/Bel-Rick-Research/Eigenmode-Orbital-Dynamics-III) (Radial Medium Gradients, Spacecraft Asteroid Discharges, and Heliospheric Squeeze-Bore Driving)  
 <!-- /research-program-navigation -->
 
 [Primary Research Paper](paper/EIGENMODE-ORBITAL-DYNAMICS.md) | [Compiled PDF](paper/EIGENMODE-ORBITAL-DYNAMICS.pdf) | [Exoplanet Predictions](paper/EXOPLANET-PREDICTIONS.md) | [Interactive 3D Simulation](simulation/index.html) | [Summation Video & Narration](summation-video/narration/YOUTUBE-SCRIPT-ELI5.md)

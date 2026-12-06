@@ -4,7 +4,9 @@
 **Framework:** Scale-Invariant Magnetohydrodynamic Wave Mechanics & Continuum Dielectric Lattice  
 **Author:** Rick Drayson  
 **Affiliation:** Bel-Rick Research  
-**Status:** Proto-Paper Manuscript (Companion to Paper 1, Rev. 3)  
+**Version:** 1.0.0 (Initial Public Manuscript)  
+**Date:** March 2026  
+**Status:** Public Research Manuscript (Companion to Paper 1, Rev. 3)  
 
 ---
 
