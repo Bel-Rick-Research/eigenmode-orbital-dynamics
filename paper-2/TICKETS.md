@@ -10,7 +10,7 @@
 
 ### TICKET-P2-01: Mathematical Formalization of Hurwitz Irrationality in Continuous MHD
 - **Status:** Open
-- **Boundary:** Translate Hurwitz's continued fraction theorem into a strict energy-minimization variational principle for the Euler-Cauchy radial wave operator $r^2 \psi'' + 2r \psi' - g\psi = 0$.
+- **Boundary:** Translate Hurwitz\x27s continued fraction theorem into a strict energy-minimization variational principle for the Euler-Cauchy radial wave operator $r^2 \psi\x27\x27 + 2r \psi\x27 - g\psi = 0$.
 - **Target:** Prove that $k = \phi$ uniquely minimizes non-linear cross-shell energy transfer $\langle \psi_n \psi_{n+1} \rangle$.
 
 ### TICKET-P2-02: ALMA DSHARP Dust-Ring Radial Spacing Statistical Audit
@@ -23,12 +23,27 @@
 - **Boundary:** Correlate formation fossil departure $|\Delta k| = |k - \phi|$ with published Rossiter-McLaughlin spin-orbit angles $\lambda_{\text{RM}}$ across multi-transiting exoplanet systems.
 - **Target:** Confirm positive monotonic rank correlation ($r_{\text{spearman}} > 0.60$).
 
-### TICKET-P2-04: Astronomical Unit Expansion ($d(AU)/dt$) and LLR $\dot{e}$ Database
+### TICKET-P2-04: Astronomical Unit Expansion ($d(\text{AU})/dt$) and LLR $\dot{e}$ Database
 - **Status:** Open
-- **Boundary:** Compile historical JPL/Russian ephemerides of $d(AU)/dt \approx +15\text{ cm/yr}$ and 40-year Lunar Laser Ranging data on anomalous eccentricity increase $\dot{e} \approx 9 \times 10^{-12}\text{ yr}^{-1}$.
+- **Boundary:** Compile historical JPL/Russian ephemerides of $d(\text{AU})/dt \approx +15\text{ cm/yr}$ and 40-year Lunar Laser Ranging data on anomalous eccentricity increase $\dot{e} \approx 9 \times 10^{-12}\text{ yr}^{-1}$.
 - **Target:** Derive the exact coupling coefficient between secular medium drift ($\delta\rho_A/\rho_A$) and cavity expansion.
 
-### TICKET-P2-05: Micro-Scale Standing Wave Confinement of Saturnian Ringlets
+### TICKET-P2-05: Classical Wave/MHD Justification for $k = \phi$ and $g_0 \approx -42.871$
 - **Status:** Open
-- **Boundary:** High-resolution radial density profile of Saturn's rings from Cassini UVIS stellar occultation data.
-- **Target:** Test whether knife-edge boundaries and sub-ringlet spacings match logarithmic sub-harmonics $r_{n,m} = r_0 k^{n/m}$ without shepherd moons.
+- **Boundary:** Replace abstract number-theoretic and quantum-adjacent "ground state" framing with an explicit classical wave or MHD mode-coupling / non-linear dispersion argument.
+- **Target:** Show how continuous three-wave/four-wave coupling in a stratified conducting medium naturally selects the maximally irrational frequency ratio $\phi$ to minimize turbulent dissipation and normal-mode coupling $g_0 \approx -42.871$.
+
+### TICKET-P2-06: Cross-Paper Number & Convention Audit Against Paper 1
+- **Status:** Resolved / Verified
+- **Boundary:** Reconcile the Solar System parameters and index convention between Paper 1 and Paper 2 (e.g. $r_0 \approx 0.21355\text{ AU}, k \approx 1.7114$, shell $n=10$ at $46.02\text{ AU}$, and Kuiper Cliff at 47–50 AU), fix the $\phi$ quadratic sign in the abstract, and separate the canonical reference row from observed planetary/moon systems in Section 3.
+- **Target:** Zero parameter drift or index collisions across Papers 1, 2, and 3.
+
+### TICKET-P2-07: Epistemic Tag & Mainstream Anomaly Audit
+- **Status:** Resolved / Verified
+- **Boundary:** Audit `[DERIVED FROM AXIOMS]` and `[DEDUCTIVE NECESSITY]` tags across Sections 2–6 so mathematical derivations are separated from disk/anomaly model extensions (`[MODEL EXTENSION / PHYSICAL HYPOTHESIS]`), and tighten the framing on contested/nuanced observables such as secular AU drift and Saturnian ringlet shepherd moons.
+- **Target:** Airtight epistemic grading that prevents mainstream dismissals.
+
+### TICKET-P2-08: Freeze-Out Mechanism & $\Delta k$ Null-Correlation Test
+- **Status:** Open
+- **Boundary:** Formalize the mechanical picture of how a radial standing-wave spacing $k$ freezes at disk gas dispersal ($t \sim 2\text{--}5\text{ Myr}$), and write a statistical test checking whether $\Delta k = k - \phi$ correlates with physical disk/system variables (host mass, metallicity, disk aspect ratio) versus behaving like random noise.
+- **Target:** Demonstrate statistically significant physical clustering of $\Delta k$.
