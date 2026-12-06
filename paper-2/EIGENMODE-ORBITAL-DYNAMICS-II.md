@@ -15,7 +15,7 @@
 In *Eigenmode Orbital Dynamics* (Paper 1), planetary and satellite semi-major axes were shown to obey the logarithmic standing-wave progression $r_n = r_0 \cdot k^n$, derived from an inverse-square radial wave operator within a scale-invariant circumstellar plasma medium ($\rho \propto r^{-2}$, $B \propto r^{-1}$). While Paper 1 derived the first-principles inner corotation anchor $r_0 \approx R_{\text{co}}(t_{\text{birth}})$ from stellar mass and protostellar rotation with zero free parameters, it treated the progression factor $k = e^\lambda$ as an empirical dispersion fit. 
 
 In this second paper, we address the physical determinants of the dispersion parameter:
-1. We formulate a classical wave-mechanical selection principle: the golden ratio $k = \phi = \frac{1+\sqrt{5}}{2} \approx 1.6180339887$ ($\lambda_\phi = \ln \phi \approx 0.4812118$) represents the unique minimum-shear, maximum-longevity harmonic equilibrium of an unperturbed circumstellar standing-wave cavity. In non-linear magnetohydrodynamics (MHD), spacing adjacent nodal shells by $\phi$ maximally detunes wave harmonics from low-order rational mode-locking ($4:3, 3:2, 2:1$), suppressing parametric resonant shear and turbulent cross-shell dissipation.
+1. We evaluate a classical wave-mechanical selection principle: under the assumptions of the present framework, the golden ratio $k = \phi = \frac{1+\sqrt{5}}{2} \approx 1.6180339887$ ($\lambda_\phi = \ln \phi \approx 0.4812118$) emerges as a candidate canonical equilibrium for an unperturbed circumstellar standing-wave cavity. In non-linear magnetohydrodynamics (MHD), spacing adjacent nodal shells by $\phi$ is shown to maximally detune wave harmonics from low-order rational mode-locking ($4:3, 3:2, 2:1$), suppressing parametric resonant shear and turbulent cross-shell dissipation.
 2. We derive the canonical normal-mode coupling parameter $g_0 \approx -42.871$, establishing a universal benchmark eigenvalue that separates unperturbed equilibrium cavities from compressed ($\Delta k < 0$) and expanded ($\Delta k > 0$) architectures.
 3. We establish the formation fossil offset $\Delta k = k - \phi$ as a quantitative diagnostic of protoplanetary disk aspect ratio $(H/r)_{r_0}$, plasma magnetization $\beta$, and early dynamical scattering, benchmarking it against high-resolution ALMA DSHARP dust rings.
 4. We evaluate major empirical orbital anomalies left unexplained by standard Newtonian and relativistic models: the reported secular increase of the Astronomical Unit ($d(\text{AU})/dt \approx +15\text{ cm/yr}$), anomalous lunar eccentricity growth ($\dot{e} \approx 9 \times 10^{-12}\text{ yr}^{-1}$) measured by Lunar Laser Ranging, the sharp confinement of fine Saturnian ring ribbons lacking shepherd moons, and the outer cutoff of the Kuiper Cliff at 47–50 AU.
@@ -51,7 +51,7 @@ To maintain stable, coherent nodal shells over the million-year lifetimes of pro
 $$\phi = \frac{1 + \sqrt{5}}{2} = [1; 1, 1, 1, \dots] \approx 1.6180339887...$$
 - Because the continued fraction expansion of $\phi$ contains solely the smallest possible partial quotient ($a_i = 1$), its rational convergents $F_{n+1}/F_n$ converge more slowly than those of any other real number.
 - In Kolmogorov–Arnold–Moser (KAM) wave mechanics, frequency ratios with maximal Diophantine distance from rationals exhibit the highest resistance to non-linear resonant perturbation and preserve invariant phase-space tori under the largest perturbation amplitudes.
-- Within an acoustic or MHD standing-wave cavity, a radial progression ratio $k = \phi$ maximally detunes all low-order parametric resonances, minimizing turbulent cross-shell shear and optimizing nodal trap longevity `[SELECTION PRINCIPLE]`.
+- Within an acoustic or MHD standing-wave cavity, a radial progression ratio $k = \phi$ is proposed to maximally detune low-order parametric resonances, reducing turbulent cross-shell shear and optimizing nodal trap longevity under idealized unperturbed conditions `[SELECTION PRINCIPLE]`.
 
 ### 2.3 Derivation of the Universal Normal-Mode Coupling Parameter $g_0 \approx -42.871$
 Setting $k = \phi$ ($\lambda_\phi = \ln \phi \approx 0.48121182$) in the radial wavenumber relation $s_0 = \pi / \ln k$:
@@ -59,7 +59,7 @@ $$s_{0,\phi} = \frac{\pi}{\ln \phi} = \frac{3.14159265...}{0.48121182...} \appro
 Inverting the Euler-Cauchy characteristic exponent equation $s_0 = \frac{1}{2}\sqrt{-1 - 4g}$ for the unperturbed coupling parameter $g_0$:
 $$s_0^2 = \frac{-1 - 4g_0}{4} \implies g_0 = -\frac{1 + 4s_{0,\phi}^2}{4}$$
 $$g_0 = -\frac{1 + 4(6.5285038)^2}{4} = -42.8710 \quad \text{[NORMAL-MODE DERIVATION]}$$
-The value $g_0 \approx -42.871$ represents the universal normal-mode benchmark of an unperturbed circumstellar or circumplanetary standing-wave cavity.
+The value $g_0 \approx -42.871$ provides a candidate normal-mode benchmark for an unperturbed circumstellar or circumplanetary standing-wave cavity under this idealized model.
 
 ---
 
@@ -113,6 +113,8 @@ which matches the measured vertical scale heights of intermediate protoplanetary
 
 ## 5. Real-World Space Anomalies: Cavity Dynamics & Boundary Perturbations
 
+*Several observational anomalies discussed below remain subjects of ongoing debate in the literature. These examples are presented as exploratory applications and tests of the framework rather than definitive validation.*
+
 ### 5.1 Reported Secular Increase of the Astronomical Unit ($d(\text{AU})/dt$)
 - **The Observational Evidence:** High-precision planetary ephemeris analyses and spacecraft radar ranging (Krasinsky & Brumberg 2004, Standish 2005, Pitjeva 2012) reported an anomalous secular expansion of the Astronomical Unit:
 $$\frac{d(\text{AU})}{dt} \approx +15 \pm 4\text{ cm/year} \quad \left(\frac{\dot{r}}{r} \approx 1.0 \times 10^{-12}\text{ yr}^{-1}\right)$$
@@ -122,13 +124,13 @@ $$\left(\frac{d(\text{AU})}{dt}\right)_{\text{standard}} = -\frac{\dot{M}_\odot}
 leaving a deficit factor of 50 to 100 unexplained.
 - **Wave Cavity Mechanism:** In our continuum framework, the standing-wave cavity is anchored to the central rotating solar vortex $r_0(t) \approx R_{\text{co}}(t)$. As the Sun loses angular momentum through the magnetized solar wind, the corotation radius slowly migrates outward. Concurrently, slow secular drift in the local medium loading expands nodal radii:
 $$r_n(t) = r_0(t) \cdot k^n \implies \frac{\dot{r}_n}{r_n} = \frac{\dot{r}_0}{r_0} \approx \text{const}$$
-predicting a uniform fractional expansion across planetary orbits `[MODEL EXTENSION / PHYSICAL HYPOTHESIS]`.
+suggesting a uniform fractional expansion across planetary orbits under this framework `[MODEL EXTENSION / PHYSICAL HYPOTHESIS]`.
 
 ### 5.2 Lunar Laser Ranging Anomalous Eccentricity Growth ($\dot{e}$)
 - **The Observational Evidence:** Over 40 years of Lunar Laser Ranging (LLR) data (Williams & Boggs 2009, 2014) reveal an unexplained rate of increase in lunar orbital eccentricity:
 $$\dot{e}_{\text{obs}} = (9 \pm 2) \times 10^{-12}\text{ yr}^{-1}$$
 - **Failure of Standard Models:** Ocean and solid-body tidal dissipation models account for at most $\dot{e}_{\text{tide}} \approx (3\text{--}4) \times 10^{-12}\text{ yr}^{-1}$, leaving an unexplained residual of $\Delta\dot{e} \approx 5 \times 10^{-12}\text{ yr}^{-1}$ ($>50\%$ of the signal).
-- **Wave Cavity Mechanism:** The Moon traverses an elliptical orbit ($e \approx 0.0549$) within Earth\x27s standing-wave cavity. Traversing between perigee and apogee across the radial wave-stress gradient $\nabla P_{\text{wave}}$ produces a non-conservative restoring torque during radial transit, systematically pumping eccentricity without net energy loss `[MODEL EXTENSION / PHYSICAL HYPOTHESIS]`.
+- **Wave Cavity Mechanism:** The Moon traverses an elliptical orbit ($e \approx 0.0549$) within Earth\x27s standing-wave cavity. Traversing between perigee and apogee across the radial wave-stress gradient $\nabla P_{\text{wave}}$ produces a non-conservative restoring torque during radial transit, potentially pumping eccentricity without net energy loss `[MODEL EXTENSION / PHYSICAL HYPOTHESIS]`.
 
 ### 5.3 Planetary Obliquity and Spin-Vortex Misalignment
 - Strong formation departures $|\Delta k| \gg 0$ reflect early violent magnetic torque or dynamical scattering.
@@ -141,7 +143,7 @@ $$\dot{e}_{\text{obs}} = (9 \pm 2) \times 10^{-12}\text{ yr}^{-1}$$
 ### 6.1 Saturn\x27s Ringlet Ribbons & The "Missing Shepherd Moon" Paradox
 - **The Observational Evidence:** Voyager and Cassini imaging demonstrated that Saturn\x27s rings consist of thousands of fine, razor-sharp ribbons and knife-edge boundaries across the A and B rings.
 - **Mainstream Shepherding vs. Reality:** Standard celestial mechanics established that narrow rings require shepherd moons to prevent collisional dispersion (confirmed for Prometheus and Pandora at the F ring, and Daphnis in the Keeler gap). However, Cassini\x27s close-proximity imaging confirmed that the thousands of fine ringlets across the main rings have **no embedded shepherd moons**. Density and bending waves explain only a subset of features near external satellite resonances.
-- **Standing-Wave Nodal Confinement:** The circumplanetary sub-disk supports higher-harmonic radial standing-wave nodes ($r_{n,m} = r_0 k^{n/m}$ where $m \in \mathbb{Z}^+$). Icy ring particles are trapped in the wave-stress potential valleys of these micro-eigenmodes, maintaining knife-edge boundaries indefinitely through standing wave pressure rather than gravitational shepherding `[MODEL EXTENSION / PHYSICAL HYPOTHESIS]`.
+- **Standing-Wave Nodal Confinement:** The circumplanetary sub-disk supports higher-harmonic radial standing-wave nodes ($r_{n,m} = r_0 k^{n/m}$ where $m \in \mathbb{Z}^+$). Icy ring particles are trapped in the wave-stress potential valleys of these micro-eigenmodes, suggesting that knife-edge boundaries may be sustained through standing wave pressure alongside or in the absence of gravitational shepherding `[MODEL EXTENSION / PHYSICAL HYPOTHESIS]`.
 
 ### 6.2 The Kuiper Cliff at 47–50 AU Reconciled with Paper 1
 - **The Observational Evidence:** The classical Kuiper Belt ends abruptly near 48 AU, where the space density of low-eccentricity, low-inclination trans-Neptunian objects drops precipitously (the "Kuiper Cliff").
@@ -170,8 +172,12 @@ $$\dot{e}_{\text{obs}} = (9 \pm 2) \times 10^{-12}\text{ yr}^{-1}$$
 
 ---
 
-## 8. Research Ledger and Boundaries
+## 8. Future Work & Research Boundaries
 
+### 8.1 Critical Future Work
+Future work is required to determine whether the observed proximity of certain astrophysical systems to $\phi$ reflects a genuine physical attractor, a statistical coincidence, or a consequence of currently unmodeled protoplanetary disk physics. Dedicated multi-fluid numerical simulations and broader exoplanetary survey analyses will be necessary to test the stability and universality of the proposed normal-mode benchmarks.
+
+### 8.2 Active Research Tickets
 Active research tickets in `TICKETS.md`:
 - `TICKET-P2-01`: Mathematical formalization of Hurwitz irrationality in continuous MHD wave operators.
 - `TICKET-P2-02`: ALMA DSHARP dust-ring radial spacing statistical audit.

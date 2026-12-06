@@ -12,15 +12,17 @@
 
 ## Abstract
 
-In *Eigenmode Orbital Dynamics I & II*, quantized orbital shells ($r_n = r_0 \cdot k^n$) and golden-ratio cavity equilibrium ($k = \phi$, $g_0 \approx -42.871$) were established as stationary normal-mode solutions of a scale-invariant circumstellar medium. In this third paper, we develop the **active electrodynamic and hydrodynamic interactions of moving matter traversing these medium gradients**, resolving major anomalies across space exploration and solar physics:
+In *Eigenmode Orbital Dynamics I & II*, quantized orbital shells ($r_n = r_0 \cdot k^n$) and golden-ratio cavity equilibrium ($k = \phi$, $g_0 \approx -42.871$) were formulated as stationary normal-mode solutions of a scale-invariant circumstellar medium. In this third paper, we investigate the **active electrodynamic and hydrodynamic interactions of moving matter traversing these medium gradients**, evaluating several persistent anomalies across space exploration and solar physics:
 
-1. **The Asteroid Electrical Discharge Anomaly:** Spacecraft approaching small, airless celestial bodies (NEAR Shoemaker at 433 Eros, Rosetta at 67P, Dawn at Vesta/Ceres, Hayabusa2 at Ryugu, OSIRIS-REx at Bennu, Giotto at Halley) repeatedly experience electrostatic discharge (ESD) events, telemetry resets, and plasma sensor saturation upon entering the body\x27s outer boundary sheath. We demonstrate that this is driven by the outward-smoothing dielectric gradient established in our continuum framework (*Unified Aetheric Spectroscopy*). A conductive spacecraft traversing localized dielectric potential contours accumulates polarization displacement current ($I_{\text{pol}} = C_{\text{sc}} \mathbf{v}_{\text{sc}} \cdot \nabla\Phi_{\text{med}}$); penetrating the outer transition sheath triggers prompt plasma breakdown ($E_{\text{sheath}} \ge 10^4\text{ V/m}$) and equalizing arc discharges, where standard solar wind models predict only $0.2\text{ V/m}$ (a 5-order-of-magnitude deficit).
+1. **The Asteroid Electrical Discharge Anomaly:** Spacecraft approaching small, airless celestial bodies (NEAR Shoemaker at 433 Eros, Rosetta at 67P, Dawn at Vesta/Ceres, Hayabusa2 at Ryugu, OSIRIS-REx at Bennu, Giotto at Halley) repeatedly experience electrostatic discharge (ESD) events, telemetry resets, and plasma sensor saturation upon entering the body\x27s outer boundary sheath. We propose that this may be driven by the outward-smoothing dielectric gradient established in our continuum framework (*Unified Aetheric Spectroscopy*). A conductive spacecraft traversing localized dielectric potential contours accumulates polarization displacement current ($I_{\text{pol}} = C_{\text{sc}} \mathbf{v}_{\text{sc}} \cdot \nabla\Phi_{\text{med}}$); penetrating the outer transition sheath triggers prompt plasma breakdown ($E_{\text{sheath}} \ge 10^4\text{ V/m}$) and equalizing arc discharges, where standard solar wind models predict only $0.2\text{ V/m}$ (a 5-order-of-magnitude deficit).
 2. **Nodal Shell Traversal Dynamics:** As spacecraft cross radial standing-wave nodes ($r_n = r_0 k^n$), localized wave-stress gradients exert non-gravitational impulses ($\Delta v$). We evaluate the Earth flyby velocity anomalies ($\Delta v_\infty$ up to $+13.5\text{ mm/s}$), distinguish residual wave-impedance drag from anisotropic thermal recoil in the Pioneer deceleration ($a_P \approx -8.74 \times 10^{-10}\text{ m/s}^2$), and explain non-thermal cometary outbursts at extreme heliodistances (>15–30 AU).
-3. **The Heliospheric Squeeze-Bore Mechanics:** We resolve the dual-direction solar paradox: why inward radial motion experiences compressive disruption while outward radial motion exhibits supersonic acceleration. Converging conical geometry ($r \to R_\odot$) acts as a compressive hydrodynamic and electromagnetic squeeze bore, shattering Kreutz sungrazing comets and providing an electrical shunt across coronal magnetic flux ropes to trigger solar flares and CMEs. Conversely, diverging conical geometry ($r \to \infty$) acts as a de Laval nozzle, converting wave potential into supersonic outward acceleration of the solar wind and providing hyperbolic non-gravitational thrust to low-mass interstellar objects (\x27Oumuamua).
+3. **The Heliospheric Squeeze-Bore Mechanics:** We evaluate a resolution to the dual-direction solar paradox: why inward radial motion experiences compressive disruption while outward radial motion exhibits supersonic acceleration. Converging conical geometry ($r \to R_\odot$) acts as a compressive hydrodynamic and electromagnetic squeeze bore, shattering Kreutz sungrazing comets and providing an electrical shunt across coronal magnetic flux ropes to trigger solar flares and CMEs. Conversely, diverging conical geometry ($r \to \infty$) acts as a de Laval nozzle, converting wave potential into supersonic outward acceleration of the solar wind and providing hyperbolic non-gravitational thrust to low-mass interstellar objects (\x27Oumuamua).
 
 ---
 
 ## 1. The Continuum Medium Gradient Foundation (Continuity from Spectroscopy Papers)
+
+*Scope & Methodological Notice:* This paper evaluates several seemingly unrelated observational anomalies across solar, planetary, and space physics. The unifying thread is not the diverse phenomena themselves, but their proposed relationship to medium gradients and standing-wave boundary interactions under the continuum framework. The intent is not to claim a settled universal explanation for every anomaly, but to test whether a single continuum wave mechanism can offer a coherent, physically grounded alternative to ad-hoc patch models.
 
 ### 1.1 Localized Medium Depression Around Celestial Mass
 In our continuum framework (*Unified Aetheric Spectroscopy*, Paper 4), macroscopic celestial bodies consist of aggregated coherent vortex structures that displace and load the surrounding dielectric lattice. Every celestial mass perturbation $M$ (star, planet, asteroid, comet) creates a localized dielectric permittivity and density depression in the medium:
@@ -63,7 +65,7 @@ Standard planetary models treat asteroids as passive dielectric rocks in a vacuu
 
 Across a typical Debye length of $\lambda_D \sim 10\text{--}100\text{ m}$ in the solar wind at 1–3 AU, the resulting electric field is:
 $$E = \frac{\Delta V}{\lambda_D} \sim \frac{10\text{ V}}{50\text{ m}} \approx 0.2\text{ V/m} \quad \text{[OBSERVED EMPIRICAL BENCHMARK]}$$
-This electric field is **five orders of magnitude below the dielectric breakdown threshold of any plasma or vacuum gap** ($E_{\text{breakdown}} \ge 10^4\text{ V/m}$). Standard solar-wind physics cannot produce energetic, lightning-like arc discharges or sensor-saturating transients from a $10\text{ V}$ potential!
+This electric field is **five orders of magnitude below the dielectric breakdown threshold of any plasma or vacuum gap** ($E_{\text{breakdown}} \ge 10^4\text{ V/m}$). Standard solar-wind photoelectric models appear insufficient by orders of magnitude to account for energetic, lightning-like arc discharges or sensor-saturating transients from a modest $\sim 10\text{ V}$ baseline.
 
 ### 2.3 Dielectric Gradient Polarization Derivation
 In our continuum framework, the localized medium depression $\Phi_{\text{med}}(r)$ around the asteroid smooths outward until it meets the ambient interplanetary medium at a discrete **Dielectric Transition Sheath** ($R_{\text{sheath}} \approx R_{\text{ast}} + \lambda_{\text{sheath}}$).
@@ -83,7 +85,7 @@ $$\Delta V_{\text{sheath}} = \int_{R_{\text{sheath}}-\delta}^{R_{\text{sheath}}+
 
 When the localized electric field exceeds the plasma breakdown threshold:
 $$E_{\text{sheath}} = \frac{\Delta V_{\text{sheath}}}{\delta} \ge E_{\text{breakdown}} \approx 10^4\text{ V/m} \quad \text{[PHYSICAL BREAKDOWN CONDITION]}$$
-a **prompt, energetic equalizing arc discharge strikes between the spacecraft chassis and the asteroid\x27s sheath**, neutralizing the polarization mismatch and driving telemetry dropouts.
+a **prompt equalizing arc discharge is proposed to strike between the spacecraft chassis and the asteroid\x27s sheath**, neutralizing the polarization mismatch and driving observed telemetry dropouts.
 
 ### 2.4 Role of Charged Regolith Dust in Sheath Equalization
 The outer transition sheath does not act in isolation; it dynamically couples to loose surface regolith:
@@ -92,7 +94,7 @@ The outer transition sheath does not act in isolation; it dynamically couples to
 - When $E_{\text{sheath}}$ approaches breakdown, electrostatic levitation lifts charged dust into the sheath, creating a high-density conductive plasma pathway that triggers explosive particle ejections (as observed at Bennu) and facilitates rapid arc discharge to approaching probes `[OBSERVED EMPIRICAL FACT]`.
 
 ### 2.5 Rubble-Pile Asteroid Cohesion via Dielectric Pinching
-This same dielectric well resolves why loose rubble-pile asteroids (Bennu, Ryugu) do not fly apart under rapid rotation. The elevated medium permittivity ($\varepsilon_A > \varepsilon_0$) creates an inward electrostrictive dielectric pinch force:
+This same dielectric well provides a candidate mechanism for why loose rubble-pile asteroids (Bennu, Ryugu) do not fly apart under rapid rotation. The elevated medium permittivity ($\varepsilon_A > \varepsilon_0$) creates an inward electrostrictive dielectric pinch force:
 $$\mathbf{F}_{\text{pinch}} = \frac{1}{2} \nabla \left( \varepsilon_A E^2 \right) \quad \text{[CONTINUUM MECHANICS DEDUCTION]}$$
 that draws polarized dielectric gravel toward the center of the potential well, providing structural cohesion without requiring non-existent chemical cementation.
 
@@ -169,7 +171,18 @@ $$\Delta V_{\text{sheath}} \propto v_r \frac{G M_{\text{ast}}}{R_{\text{sheath}}
 
 ---
 
-## 6. Research Boundaries and Tickets
+## 6. Known Limitations of the Present Framework
+
+This exploratory framework presently lacks:
+- **Full 3D Non-Linear MHD Simulation Validation:** Magnetohydrodynamic numerical codes must be run to test whether these analytical wave-stress gradients remain stable in turbulent, multi-fluid boundary layers.
+- **Self-Consistent N-Body Trajectory Integrations:** Numerical planetary ephemeris integration codes (e.g. REBOUND, MERCURY) incorporating wave-stress terms have not yet been deployed.
+- **Comprehensive Spacecraft Telemetry Audits:** Primary engineering telemetry archives across missions (NEAR, Rosetta, Dawn, Hayabusa2, OSIRIS-REx) require independent extraction and re-analysis against orbital phase.
+- **Quantitative Flare/CME Trigger Modeling:** Detailed electrodynamic modeling of cometary vapor ablation coupling to coronal magnetic flux ropes is required to establish threshold plasma conductivities.
+- **Independent Replication of Debated Anomaly Datasets:** Several observational effects (Pioneer residual, Earth flyby velocity jumps) remain contested in the literature, demanding tests against modern, unperturbed spacecraft baselines.
+
+---
+
+## 7. Research Boundaries and Tickets
 
 Active research tickets in `TICKETS.md`:
 - `TICKET-P3-01`: Mathematical derivation of spacecraft polarization currents across localized etheric gradient wells.
