@@ -11,7 +11,10 @@
 
 **Classification:** Theoretical & Observational Astrophysics — Macroscopic Standing Wave Mechanics  
 **Author:** Rick Drayson  
-**Date:** September 2026 (Revision 3 — cleaned for submission)  
+**Affiliation:** Bel-Rick Research  
+**Version:** 1.1.0 (Trilogy Edition — Companion to Papers II & III)  
+**Date:** September 2026 / Revised December 2026  
+**Zenodo Preprint:** [10.5281/zenodo.22654324](https://doi.org/10.5281/zenodo.22654324)  
 
 ---
 
